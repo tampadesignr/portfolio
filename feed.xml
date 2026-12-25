@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-25T06:44:16-05:00</updated>
+    <updated>2026-12-25T06:50:54-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -35,7 +35,7 @@
                     <p><img src="https://rudytrnka.com/media/posts/63/Z89XBDRP9BCEZVP671CBC2NJE0.png" class="type:primaryImage" alt="" /></p>
                 <p>This was my first experiment to see how my work as an artist would translate over into the AI model world by training a SDXL model with a few examples of my work of different mediums, styles and concepts. This lora with just seven data samples was able to increase the creative outputs to extremely wild with a high strength or at .3 this lora acted as a perfect detailer enhancer of any prompt compared to the ones available at the time this was on par with the ability to surpass other detailers or enhancers.</p>
 <p>What I learned with this model was the power of composition and selective keywords in combination with the purpose of creating more creative imagery and better prompt adherence. The words i choose to associate with the training data images had a profound effect on the final lora. I read everything I could that was being done at the time to progress or make better images and tried everything that wasn't being tried that i felt was being overlooked because it did not fit what the community had accepted as the method or way to achieve a good working lora.</p>
-<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1534538/imagination-upgraded-detail-tweaker-lora-enhancer-2025?modelVersionId=1736274" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
+<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1534538/myststyle-imagination?modelVersionId=1736274" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>sample gallery from the first version::</p>
 <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/63/gallery/9JCDKYWAM5EE6998DSNNJ766S0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/63/gallery/9JCDKYWAM5EE6998DSNNJ766S0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
@@ -57,7 +57,7 @@
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/63/gallery/Z89XBDRP9BCEZVP671CBC2NJE0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/63/gallery/Z89XBDRP9BCEZVP671CBC2NJE0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
 </div></div>
 <p>To continue with this concept I added a few more images of my artwork based on the outcomes from the first version to see how much further I could push the creativity and prompt adherence. </p>
-<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1534538/imagination-upgraded-detail-tweaker-lora-enhancer-2025?modelVersionId=1951804" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
+<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1534538/myststyle-imagination?modelVersionId=1951804" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>samples from second version::</p>
 <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/63/gallery/THD2MZGVT9FJR1CSFDQ0W3TK40.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/63/gallery/THD2MZGVT9FJR1CSFDQ0W3TK40-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
