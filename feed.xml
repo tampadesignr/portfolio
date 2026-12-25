@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-25T08:26:25-05:00</updated>
+    <updated>2026-12-25T08:28:39-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -27,13 +27,13 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://rudytrnka.com/media/posts/65/A1CDFTW5Z37ZEPH74YVA41N410.png" alt="" />
-                    To continue my learning and understanding of of AI image models this&hellip;
+                    To continue my learning and understanding of AI image models this was&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
                     <p><img src="https://rudytrnka.com/media/posts/65/A1CDFTW5Z37ZEPH74YVA41N410.png" class="type:primaryImage" alt="" /></p>
-                <p>To continue my learning and understanding of of AI image models this was my first try at a character concept style lora with a specific desired outcome. I made this lora to continue my main project and focus of being able to control the outcome of the output by trying every aspect of the lora making process that is being done by other creators. I choose this concept because the base models struggled with this concept, so this would be a useful learning experiment.</p>
+                <p>To continue my learning and understanding of AI image models this was my first try at a character concept style lora with a specific desired outcome. I made this lora to continue my main project and focus of being able to control the outcome of the output by trying every aspect of the lora making process that is being done by other creators. I choose this concept because the base models struggled with this concept, so this would be a useful learning experiment.</p>
 <p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1705925/myststyle-psychedelic-collection" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>sample gallery::</p>
 <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
