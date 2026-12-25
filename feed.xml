@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-25T09:00:09-05:00</updated>
+    <updated>2026-12-25T09:46:19-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -16,6 +16,7 @@
         </author>
         <link href="https://rudytrnka.com/chillin-at-buzz-park-sdxl-illus-lora.html"/>
         <id>https://rudytrnka.com/chillin-at-buzz-park-sdxl-illus-lora.html</id>
+        <media:content url="https://rudytrnka.com/media/posts/66/B62W93DHDT1XM9WK0RHMH9QCR0.png" medium="image" />
             <category term="SDXL"/>
             <category term="Lora"/>
             <category term="Image Generation Model"/>
@@ -25,11 +26,13 @@
         <updated>2026-12-25T08:51:10-05:00</updated>
             <summary type="html">
                 <![CDATA[
+                        <img src="https://rudytrnka.com/media/posts/66/B62W93DHDT1XM9WK0RHMH9QCR0.png" alt="" />
                     One thing over a year ago, that was a difficult task for&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://rudytrnka.com/media/posts/66/B62W93DHDT1XM9WK0RHMH9QCR0.png" class="type:primaryImage" alt="" /></p>
                 <p>One thing over a year ago, that was a difficult task for SDXL base derived models like <a class="mantine-focus-auto m_849cf0da m_b6d8b162 mantine-Text-root mantine-Anchor-root" data-inherit="true" data-underline="hover" href="https://civitai.red/ecosystems/illustrious">Illustrious</a> which was built from SDXL was making any kind of text. Lora's at the time were limited to characters holding a simple sign and I wanted to see what it would take to push the creativity of adding text to an image. For this experiment I did not vary the imagery data to see what the result was based on knowing what the training data was and what could be made from basically 1 concept prompt but with varied locations of the sign in the image with more then just one word clearly readable. The main word was Buzz which is related to civitai.com which this lora was made for.</p>
 <p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1912689/chillin-at-buzz-park" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>sample gallery::</p>
