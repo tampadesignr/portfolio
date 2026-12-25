@@ -3,12 +3,57 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-25T07:26:23-05:00</updated>
+    <updated>2026-12-25T08:26:25-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
     <id>https://rudytrnka.com</id>
 
+    <entry>
+        <title>Helping Hands with Many Arms SDXL Lora</title>
+        <author>
+            <name>Rudy</name>
+        </author>
+        <link href="https://rudytrnka.com/helping-hands-with-many-arms-sdxl-lora.html"/>
+        <id>https://rudytrnka.com/helping-hands-with-many-arms-sdxl-lora.html</id>
+        <media:content url="https://rudytrnka.com/media/posts/65/A1CDFTW5Z37ZEPH74YVA41N410.png" medium="image" />
+            <category term="SDXL"/>
+            <category term="Lora"/>
+            <category term="Image Generation Model"/>
+            <category term="AI Model"/>
+            <category term="AI"/>
+
+        <updated>2026-12-25T08:25:23-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rudytrnka.com/media/posts/65/A1CDFTW5Z37ZEPH74YVA41N410.png" alt="" />
+                    To continue my learning and understanding of of AI image models this&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rudytrnka.com/media/posts/65/A1CDFTW5Z37ZEPH74YVA41N410.png" class="type:primaryImage" alt="" /></p>
+                <p>To continue my learning and understanding of of AI image models this was my first try at a character concept style lora with a specific desired outcome. I made this lora to continue my main project and focus of being able to control the outcome of the output by trying every aspect of the lora making process that is being done by other creators. I choose this concept because the base models struggled with this concept, so this would be a useful learning experiment.</p>
+<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1705925/myststyle-psychedelic-collection" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
+<p>sample gallery::</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/PFP8ZD9S6E2DBYWRCA59JW7M40.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/PFP8ZD9S6E2DBYWRCA59JW7M40-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/NZB10PZ1V5YDGS0JWHX6WFGXC0.png" data-size="3072x1920"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/NZB10PZ1V5YDGS0JWHX6WFGXC0-thumbnail.png" alt="" width="768" height="480"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/05JK3W1YPKS8SBSSFZPVYGR9X0.jpg" data-size="1216x832"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/05JK3W1YPKS8SBSSFZPVYGR9X0-thumbnail.jpg" alt="" width="768" height="525"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/HSPHTB2QNW4VYK733MQQ5Z7XS0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/HSPHTB2QNW4VYK733MQQ5Z7XS0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/QN95Q1QKEXTY64E1647MBEKP80.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/QN95Q1QKEXTY64E1647MBEKP80-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/KNXB12MNG0R58P6AAT9E91M2Q0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/KNXB12MNG0R58P6AAT9E91M2Q0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/G6FV2M9XA3Q2H4G3XK9JBYP1W0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/G6FV2M9XA3Q2H4G3XK9JBYP1W0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/XFSY6KPJ6KD4P7KGYSS6ZZMBP0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/XFSY6KPJ6KD4P7KGYSS6ZZMBP0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/A1CDFTW5Z37ZEPH74YVA41N410.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/A1CDFTW5Z37ZEPH74YVA41N410-thumbnail.png" alt="" width="768" height="987"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/JHJN9ET7GSVE79Y33JMG08AQ10.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/JHJN9ET7GSVE79Y33JMG08AQ10-thumbnail.png" alt="" width="768" height="987"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/86NNM1V2YG26H5QTWS6HGBQ2N0.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/86NNM1V2YG26H5QTWS6HGBQ2N0-thumbnail.png" alt="" width="768" height="987"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/GPMN0FDYYY4M6KNVEA85X94920.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/GPMN0FDYYY4M6KNVEA85X94920-thumbnail.png" alt="" width="768" height="987"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/65/gallery/22C80RQB8R0DNSTP0CQK0Q77A0.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/65/gallery/22C80RQB8R0DNSTP0CQK0Q77A0-thumbnail.png" alt="" width="768" height="987"></a></figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Psychedelic SDXL Lora</title>
         <author>
@@ -385,46 +430,6 @@
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/55/gallery/Qwen_Edit_2511_00900_.png" data-size="1440x1016"><img loading="lazy" src="https://rudytrnka.com/media/posts/55/gallery/Qwen_Edit_2511_00900_-thumbnail.png" alt="" width="768" height="542"></a></figure>
 </div></div>
 <p>This was a drawing for a friend that was a wedding present for an Islander Hockey fan. I used the center player as a focal to bend the reality around the scene to capture a few iconic type hockey scenes in one perspective. Because the perspectives are skewed around the center player holding the Stanley Cup it was interesting to see how AI would deal with picture.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Woman Resting on Chair</title>
-        <author>
-            <name>Rudy</name>
-        </author>
-        <link href="https://rudytrnka.com/woman-resting-on-chair.html"/>
-        <id>https://rudytrnka.com/woman-resting-on-chair.html</id>
-        <media:content url="https://rudytrnka.com/media/posts/54/Qwen_Edit_2511_01601_.png" medium="image" />
-            <category term="Sketch"/>
-            <category term="Rough Sketch"/>
-            <category term="AI Image"/>
-
-        <updated>2026-08-02T05:30:10-04:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://rudytrnka.com/media/posts/54/Qwen_Edit_2511_01601_.png" alt="" />
-                    This is a sketch that was unplanned, a surprise, and my first&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://rudytrnka.com/media/posts/54/Qwen_Edit_2511_01601_.png" class="type:primaryImage" alt="" /></p>
-                <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01597_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01597_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/IMG_20131211_100859.jpg" data-size="1936x2592"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/IMG_20131211_100859-thumbnail.jpg" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01599_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01599_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01601_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01601_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01603_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01603_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01604_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01604_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01607_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01607_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01610_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01610_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01612_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01612_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01615_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01615_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01617_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01617_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01595_.png" data-size="968x1296"><img loading="lazy" src="https://rudytrnka.com/media/posts/54/gallery/Qwen_Edit_2511_01595_-thumbnail.png" alt="" width="768" height="1028"></a></figure>
-</div></div>
-<p>This is a sketch that was unplanned, a surprise, and my first time drawing somebody posing just for me. I drove some Navy buddies home a few states away and one of them knew I liked to draw and he had a surprise for me. He leads me up stairs to a apartment and tells me this girl is for you to draw, well this was a surprise, I was not expecting this and honestly one of the coolest surprises anyone has given me. She was sitting in the room just as I drew her, she did ask me what I wanted her to do and I said as you are is fine. I will admit I could have done better but I just drove for 6 hours and was a little tired but was passing up the experience. This was fun to try different AI styles converting the image to a finished art piece.</p>
             ]]>
         </content>
     </entry>
