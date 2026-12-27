@@ -3,19 +3,67 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-27T05:51:15-05:00</updated>
+    <updated>2026-12-27T06:23:37-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
     <id>https://rudytrnka.com</id>
 
     <entry>
-        <title>Creepy Dark Atmosphere Enhancer</title>
+        <title>Glamorize SDXL Lora</title>
         <author>
             <name>Rudy</name>
         </author>
-        <link href="https://rudytrnka.com/creepy-dark-atmosphere-enhancer.html"/>
-        <id>https://rudytrnka.com/creepy-dark-atmosphere-enhancer.html</id>
+        <link href="https://rudytrnka.com/glamorize.html"/>
+        <id>https://rudytrnka.com/glamorize.html</id>
+        <media:content url="https://rudytrnka.com/media/posts/69/KEW2C9SJAM1GJ0AWRB2V5PFMV0.png" medium="image" />
+            <category term="SDXL"/>
+            <category term="Lora"/>
+            <category term="Image Generation Model"/>
+            <category term="AI Models"/>
+            <category term="AI"/>
+
+        <updated>2026-12-27T06:13:13-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rudytrnka.com/media/posts/69/KEW2C9SJAM1GJ0AWRB2V5PFMV0.png" alt="" />
+                    This lora I wanted to explore a sort of character concept mixed&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rudytrnka.com/media/posts/69/KEW2C9SJAM1GJ0AWRB2V5PFMV0.png" class="type:primaryImage" alt="" /></p>
+                <p>This lora I wanted to explore a sort of character concept mixed with a style concept. The goal was an elegant feel with a focus on the wavy hair and glittery dress. The atmosphere was designed to give a soft gently feeling to bring out the beauty of a retro styled magazine cover. I first saw this style in a request on Reddit and wanted to give this concept a try since I wanted to try all aspects of lora building.</p>
+<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/2101223/glamorize" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
+<p>sample gallery::</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/PM2J7Y7BHEB8TDZAZXT0N5WYD0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/PM2J7Y7BHEB8TDZAZXT0N5WYD0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/6VS48F6T11EPVGA590M0D1E2Y0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/6VS48F6T11EPVGA590M0D1E2Y0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/5DZ7RDHG4R5CV55EXHXJ340BQ0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/5DZ7RDHG4R5CV55EXHXJ340BQ0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/03WZ8Q25F7ZSAPH5X7XVH5QCV0.jpg" data-size="2624x3840"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/03WZ8Q25F7ZSAPH5X7XVH5QCV0-thumbnail.jpg" alt="" width="768" height="1124"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/1E0H3RA4ZHD53VSDWBSNDA17T0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/1E0H3RA4ZHD53VSDWBSNDA17T0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/6T9K8T1DT1C12NBAVKPMS5H6G0.jpg" data-size="2560x3584"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/6T9K8T1DT1C12NBAVKPMS5H6G0-thumbnail.jpg" alt="" width="768" height="1075"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/5YDDAJV4FCMEA9K9V1RJDPKPB0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/5YDDAJV4FCMEA9K9V1RJDPKPB0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/CY5ATDTGGJJB5H6W13VYPXJ760.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/CY5ATDTGGJJB5H6W13VYPXJ760-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/B8F120AZX1DYCFPTESRFH6GHR0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/B8F120AZX1DYCFPTESRFH6GHR0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/K5AQZRRN4T9KNPN9K52H3A2G10.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/K5AQZRRN4T9KNPN9K52H3A2G10-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/DA0H2V4FGWVJX976EAPD1QACA0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/DA0H2V4FGWVJX976EAPD1QACA0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/FHZ7VG3R3XZD4GQS13KP4KMXB0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/FHZ7VG3R3XZD4GQS13KP4KMXB0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/EK8T23VSG10TBCT2WHY5B2FE30.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/EK8T23VSG10TBCT2WHY5B2FE30-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/KEW2C9SJAM1GJ0AWRB2V5PFMV0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/KEW2C9SJAM1GJ0AWRB2V5PFMV0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/69/gallery/KB8N9ZC1KNP150NCF9GM588D30.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/69/gallery/KB8N9ZC1KNP150NCF9GM588D30-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+</div></div>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Creepy Dark Atmosphere Enhancer illus Lora</title>
+        <author>
+            <name>Rudy</name>
+        </author>
+        <link href="https://rudytrnka.com/creepy-dark-atmosphere-enhancer-illus-lora.html"/>
+        <id>https://rudytrnka.com/creepy-dark-atmosphere-enhancer-illus-lora.html</id>
         <media:content url="https://rudytrnka.com/media/posts/68/TAMWKK6WCFAYZCY6KHB4FMFP50.png" medium="image" />
             <category term="SDXL"/>
             <category term="Lora"/>
@@ -440,40 +488,6 @@
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/59/gallery/ComfyUI_00450_.png" data-size="1224x1688"><img loading="lazy" src="https://rudytrnka.com/media/posts/59/gallery/ComfyUI_00450_-thumbnail.png" alt="" width="768" height="1059"></a></figure>
 </div></div>
 <p>This is a surreal image that is part of a real room i once visited when some friends invited me to a stranger's house. I recall finding the shape and placement of objects interesting and this drawing was born. Images like this are fun to give to AI and watch how it interprets the environment and how it chooses colors and design when some color was in the original image.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Is Our World Really Round</title>
-        <author>
-            <name>Rudy</name>
-        </author>
-        <link href="https://rudytrnka.com/is-our-world-really-round.html"/>
-        <id>https://rudytrnka.com/is-our-world-really-round.html</id>
-        <media:content url="https://rudytrnka.com/media/posts/58/Qwen_Edit_2511_00914_.png" medium="image" />
-            <category term="Rough Sketch"/>
-            <category term="AI Image"/>
-
-        <updated>2026-08-04T01:07:22-04:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://rudytrnka.com/media/posts/58/Qwen_Edit_2511_00914_.png" alt="" />
-                    I have a sketch book from when I was in elementary school&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://rudytrnka.com/media/posts/58/Qwen_Edit_2511_00914_.png" class="type:primaryImage" alt="" /></p>
-                <div class="gallery-wrapper"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00912_.png" data-size="1208x904"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00912_-thumbnail.png" alt="" width="768" height="575"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/20251106_023416.jpg" data-size="4032x3024"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/20251106_023416-thumbnail.jpg" alt="" width="768" height="576"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00919_.png" data-size="1208x904"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00919_-thumbnail.png" alt="" width="768" height="575"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00918_.png" data-size="1208x904"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00918_-thumbnail.png" alt="" width="768" height="575"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00916_.png" data-size="1208x904"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00916_-thumbnail.png" alt="" width="768" height="575"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00915_.png" data-size="1208x904"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00915_-thumbnail.png" alt="" width="768" height="575"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00914_.png" data-size="1208x904"><img loading="lazy" src="https://rudytrnka.com/media/posts/58/gallery/Qwen_Edit_2511_00914_-thumbnail.png" alt="" width="768" height="575"></a></figure>
-</div></div>
-<p>I have a sketch book from when I was in elementary school and this is a drawing I did in that sketchbook that puzzles me as I wonder why I drew this. My take away is that I been thinking about the world around me my entire life, I never stopped observing and wondering about this reality we share. Of course I had to have fun with this drawing from my childhood and add a little something extra : )</p>
             ]]>
         </content>
     </entry>
