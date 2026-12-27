@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-27T03:04:50-05:00</updated>
+    <updated>2026-12-27T03:23:56-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -34,7 +34,7 @@
             <![CDATA[
                     <p><img src="https://rudytrnka.com/media/posts/67/EBZMVYE4731D31WC6GCPQ4RDE0.png" class="type:primaryImage" alt="" /></p>
                 <p>My major exploration of AI models was doing challenges on civitai.com where I learned what it takes to add creativity and prompt adherence. The challenges when I started were very difficult and for a while and I thought it was my workflow and prompts till I began building the AI models myself. </p>
-<p>My first checkpoint I just merged a few checkpoints and a lora I created with training data that consisted of place, things, and objects that when i prompted for them with other checkpoints the images were lacking the details. I had no idea about weight of the models and put my lora in at full strength, at the time I thought I was suppose to do that to make it work but the checkpoint worked and that was good enough for me at the time.</p>
+<p>My first checkpoint I just merged a few checkpoints and a lora I created with training data that consisted of places, things, and objects that when i prompted for them with other checkpoints the images were lacking the details. I had no idea about weight of the models and put my lora in at full strength, at the time I thought I was suppose to do that to make it work but the checkpoint worked and that was good enough for me at the time.</p>
 <p>What I learned at this point was I was onto something about how to make models better with my vision of creativity.</p>
 <p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1500905/g0dd355" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>sample gallery::</p>
