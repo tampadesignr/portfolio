@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-28T10:39:01-05:00</updated>
+    <updated>2026-12-28T10:45:13-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -33,7 +33,7 @@
         <content type="html">
             <![CDATA[
                     <p><img src="https://rudytrnka.com/media/posts/77/sweethoneyIllus_v20_1099643084575198_00001_.png" class="type:primaryImage" alt="" /></p>
-                <p>After successful making a lora with a dataset from a larger model, I continued with this model. The previous model cd's and this and the next few where made to help with style concepts that Illustrious had trouble with so these were experiments to see if making better training data only capable recently with newer models would help solve some issues. The training data would have taken months to make manually with traditional methods and now in two hours the same visual imagery could be made and enhance older models outputs.</p>
+                <p>After successful making a lora with a dataset from a larger model, I continued with this model. The previous model cd's and this and the next few where made to help with style concepts that Illustrious and SDXL had trouble with so these were experiments to see if making better training data only capable recently with newer models would help solve some issues. The training data would have taken months to make manually with traditional methods and now in two hours the same visual imagery could be made and enhance older models outputs.</p>
 <p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/2444523/myststyle-origami-universe-illus" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>sample gallery::</p>
 <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
