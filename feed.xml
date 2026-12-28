@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-28T08:26:16-05:00</updated>
+    <updated>2026-12-28T08:36:28-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -84,12 +84,12 @@
         </content>
     </entry>
     <entry>
-        <title>World Morph Helper Collection</title>
+        <title>World Morph Helper Collection SDXL Loras</title>
         <author>
             <name>Rudy</name>
         </author>
-        <link href="https://rudytrnka.com/world-morph-helper-collection.html"/>
-        <id>https://rudytrnka.com/world-morph-helper-collection.html</id>
+        <link href="https://rudytrnka.com/world-morph-helper-collection-sdxl-loras.html"/>
+        <id>https://rudytrnka.com/world-morph-helper-collection-sdxl-loras.html</id>
         <media:content url="https://rudytrnka.com/media/posts/74/ACBCWKS1KG9V67EKGA6D6914F0.png" medium="image" />
             <category term="SDXL"/>
             <category term="Lora"/>
@@ -191,12 +191,12 @@
         </content>
     </entry>
     <entry>
-        <title>MYSTstyle Frost</title>
+        <title>MYSTstyle Frost SDXL Lora</title>
         <author>
             <name>Rudy</name>
         </author>
-        <link href="https://rudytrnka.com/myststyle-frost.html"/>
-        <id>https://rudytrnka.com/myststyle-frost.html</id>
+        <link href="https://rudytrnka.com/myststyle-frost-sdxl-lora.html"/>
+        <id>https://rudytrnka.com/myststyle-frost-sdxl-lora.html</id>
         <media:content url="https://rudytrnka.com/media/posts/73/FTJYNNPF4C37JNCXNP3SH3EMD0.png" medium="image" />
             <category term="SDXL"/>
             <category term="Lora"/>
@@ -249,12 +249,12 @@
         </content>
     </entry>
     <entry>
-        <title>MYSTmix Creative Booster</title>
+        <title>MYSTmix Creative Booster SDXL Lora</title>
         <author>
             <name>Rudy</name>
         </author>
-        <link href="https://rudytrnka.com/mystmix-creative-booster.html"/>
-        <id>https://rudytrnka.com/mystmix-creative-booster.html</id>
+        <link href="https://rudytrnka.com/mystmix-creative-booster-sdxl-lora.html"/>
+        <id>https://rudytrnka.com/mystmix-creative-booster-sdxl-lora.html</id>
         <media:content url="https://rudytrnka.com/media/posts/72/Z7YY3RJ9NE9HGN1W1GVPMXPBG0.png" medium="image" />
             <category term="SDXL"/>
             <category term="Lora"/>
@@ -304,12 +304,12 @@
         </content>
     </entry>
     <entry>
-        <title>MYSTmix Semi Real</title>
+        <title>MYSTmix Semi Real Checkpoint</title>
         <author>
             <name>Rudy</name>
         </author>
-        <link href="https://rudytrnka.com/mystmix-semi-real.html"/>
-        <id>https://rudytrnka.com/mystmix-semi-real.html</id>
+        <link href="https://rudytrnka.com/mystmix-semi-real-checkpoint.html"/>
+        <id>https://rudytrnka.com/mystmix-semi-real-checkpoint.html</id>
         <media:content url="https://rudytrnka.com/media/posts/71/8H7NVMMKFG3PMKJS2G046YJB30.png" medium="image" />
             <category term="SDXL"/>
             <category term="Image Generation Model"/>
