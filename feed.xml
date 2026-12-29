@@ -3,7 +3,7 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-29T04:30:57-05:00</updated>
+    <updated>2026-12-29T04:38:46-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
@@ -35,7 +35,7 @@
             <![CDATA[
                     <p><img src="https://rudytrnka.com/media/posts/78/RTGJNNVMKV5TTGMRFPB9ZQXFQ0.jpg" class="type:primaryImage" alt="" /></p>
                 <p>Using the same data set to train Illustrious and SDXL yield similar loras for the slime. I was building a larger dataset and this is part of a larger project, I first created each style and create a lora with the data to make sure the dataset allow for flexibility.</p>
-<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/2444523/myststyle-origami-universe-illus" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
+<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/2447685/myststyle-slime-universe-illus-sdxl" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
 <p>sample gallery illus::</p>
 <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/5FBYX8M2N1VSCY685M0GPMYWQ0.jpg" data-size="1248x1824"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/5FBYX8M2N1VSCY685M0GPMYWQ0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
