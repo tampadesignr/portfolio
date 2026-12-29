@@ -3,12 +3,80 @@
     <title>rudytrnka.com</title>
     <link href="https://rudytrnka.com/feed.xml" rel="self" />
     <link href="https://rudytrnka.com" />
-    <updated>2026-12-28T11:09:32-05:00</updated>
+    <updated>2026-12-29T04:30:57-05:00</updated>
     <author>
         <name>Rudy</name>
     </author>
     <id>https://rudytrnka.com</id>
 
+    <entry>
+        <title>MYSTstyle Slime Universe illus and SDXL Lora</title>
+        <author>
+            <name>Rudy</name>
+        </author>
+        <link href="https://rudytrnka.com/myststyle-slime-universe-illus-and-sdxl-lora.html"/>
+        <id>https://rudytrnka.com/myststyle-slime-universe-illus-and-sdxl-lora.html</id>
+        <media:content url="https://rudytrnka.com/media/posts/78/RTGJNNVMKV5TTGMRFPB9ZQXFQ0.jpg" medium="image" />
+            <category term="SDXL"/>
+            <category term="Lora"/>
+            <category term="Image Generation Model"/>
+            <category term="Illustrious"/>
+            <category term="AI Models"/>
+            <category term="AI"/>
+
+        <updated>2026-12-29T03:51:45-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://rudytrnka.com/media/posts/78/RTGJNNVMKV5TTGMRFPB9ZQXFQ0.jpg" alt="" />
+                    Using the same data set to train Illustrious and SDXL yield similar&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://rudytrnka.com/media/posts/78/RTGJNNVMKV5TTGMRFPB9ZQXFQ0.jpg" class="type:primaryImage" alt="" /></p>
+                <p>Using the same data set to train Illustrious and SDXL yield similar loras for the slime. I was building a larger dataset and this is part of a larger project, I first created each style and create a lora with the data to make sure the dataset allow for flexibility.</p>
+<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/2444523/myststyle-origami-universe-illus" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
+<p>sample gallery illus::</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/5FBYX8M2N1VSCY685M0GPMYWQ0.jpg" data-size="1248x1824"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/5FBYX8M2N1VSCY685M0GPMYWQ0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/CEE6WGY0824J014XGP55WTPE80.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/CEE6WGY0824J014XGP55WTPE80-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/R2VBK196NNBBAM773ND3T5AVS0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/R2VBK196NNBBAM773ND3T5AVS0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/FDJJAAEWV3PK51VAK126C00G20.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/FDJJAAEWV3PK51VAK126C00G20-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/FGCK3FJYGFAYH2KPPCCZNKWGD0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/FGCK3FJYGFAYH2KPPCCZNKWGD0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/41T5DD3ZDY6SV3PRQ8RDDDQ5F0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/41T5DD3ZDY6SV3PRQ8RDDDQ5F0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/6Y955PV3F9F8AXN0PPR3W0TY70.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/6Y955PV3F9F8AXN0PPR3W0TY70-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/SS7M3S538N9EHJAZE78G7PEBH0.webp" data-size="450x658"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/SS7M3S538N9EHJAZE78G7PEBH0-thumbnail.webp" alt="" width="450" height="658"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/J2WK3RXF9F0WA0S6BQ0XRM1020.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/J2WK3RXF9F0WA0S6BQ0XRM1020-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/SMGS7VSP24Q0V9KE11S92R7N10.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/SMGS7VSP24Q0V9KE11S92R7N10-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/04ANPJE5RN42N8AFADX3BZN2H0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/04ANPJE5RN42N8AFADX3BZN2H0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/CESWS194SJ8T2WQ6A2AVX60QG0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/CESWS194SJ8T2WQ6A2AVX60QG0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/EZVY5D8R1ZAGMPH8H99B13BNJ0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/EZVY5D8R1ZAGMPH8H99B13BNJ0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/XNX5JVJE989YY984DNDB1876K0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/XNX5JVJE989YY984DNDB1876K0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/SEJBTZES16SVH8QHX28VD4KSM0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/SEJBTZES16SVH8QHX28VD4KSM0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
+</div></div>
+<p>sample gallery SDXL::</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/RTGJNNVMKV5TTGMRFPB9ZQXFQ0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/RTGJNNVMKV5TTGMRFPB9ZQXFQ0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/7S9DMBA6MBE9BRRFP9NHDGB060.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/7S9DMBA6MBE9BRRFP9NHDGB060-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/FCW12HFJWEFRVN1PBHX526MPY0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/FCW12HFJWEFRVN1PBHX526MPY0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/44YASCWS5MV5C62XZ8VPVDSTP0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/44YASCWS5MV5C62XZ8VPVDSTP0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/E29TF3RZSJFQBMD2DH2EE3NJQ0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/E29TF3RZSJFQBMD2DH2EE3NJQ0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/1W0B2Z1Z36TAHXPGQJ5H37M9F0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/1W0B2Z1Z36TAHXPGQJ5H37M9F0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/N4J3QSCNDXY3EV0JNX21CNSTQ0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/N4J3QSCNDXY3EV0JNX21CNSTQ0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/GPAQC0ADC0GG3GYG7S18BMGGN0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/GPAQC0ADC0GG3GYG7S18BMGGN0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/TWKFN8BKCZ8B2ZCX98TXKB4110.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/TWKFN8BKCZ8B2ZCX98TXKB4110-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/EMDBK1HFCF3SNKMTZG7TC4M2P0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/EMDBK1HFCF3SNKMTZG7TC4M2P0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/6G90BH3EQNWPP16SKDZHQY2X10.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/6G90BH3EQNWPP16SKDZHQY2X10-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/NPYDV4H58J8TGCWA0MH6NK2DH0.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/NPYDV4H58J8TGCWA0MH6NK2DH0-thumbnail.png" alt="" width="768" height="987"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/CNW661Z4DDPY85NFB545ZKMM00.jpg" data-size="1344x768"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/CNW661Z4DDPY85NFB545ZKMM00-thumbnail.jpg" alt="" width="768" height="439"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/Q3QW93KCBDX8PR9FK8KHV6MSJ0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/Q3QW93KCBDX8PR9FK8KHV6MSJ0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/M3AYMJ8QBEMHMT4V1FF4YJBYW0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/M3AYMJ8QBEMHMT4V1FF4YJBYW0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/RW9EXMYVW5RBHGC4DJ53H90PA0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/RW9EXMYVW5RBHGC4DJ53H90PA0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/78/gallery/C1SPJFV79HS87EKKTDVARFG9X0.jpg" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/78/gallery/C1SPJFV79HS87EKKTDVARFG9X0-thumbnail.jpg" alt="" width="768" height="1122"></a></figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>MYSTstyle Origami Universe illus Lora</title>
         <author>
@@ -552,57 +620,6 @@
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/68/gallery/S0XPQ62VWYHPD2KHZ72JXS1PF0.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/68/gallery/S0XPQ62VWYHPD2KHZ72JXS1PF0-thumbnail.png" alt="" width="768" height="1122"></a></figure>
 <figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/68/gallery/TAMWKK6WCFAYZCY6KHB4FMFP50.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/68/gallery/TAMWKK6WCFAYZCY6KHB4FMFP50-thumbnail.png" alt="" width="768" height="1122"></a></figure>
 </div></div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>g0dd355 SDXL Checkpoint</title>
-        <author>
-            <name>Rudy</name>
-        </author>
-        <link href="https://rudytrnka.com/g0dd355-sdxl-checkpoint.html"/>
-        <id>https://rudytrnka.com/g0dd355-sdxl-checkpoint.html</id>
-        <media:content url="https://rudytrnka.com/media/posts/67/EBZMVYE4731D31WC6GCPQ4RDE0.png" medium="image" />
-            <category term="SDXL"/>
-            <category term="Lora"/>
-            <category term="Image Generation Model"/>
-            <category term="Checkpoint"/>
-            <category term="AI Models"/>
-            <category term="AI"/>
-
-        <updated>2026-12-27T02:45:09-05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://rudytrnka.com/media/posts/67/EBZMVYE4731D31WC6GCPQ4RDE0.png" alt="" />
-                    My major exploration of AI models was doing challenges on civitai.com where&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://rudytrnka.com/media/posts/67/EBZMVYE4731D31WC6GCPQ4RDE0.png" class="type:primaryImage" alt="" /></p>
-                <p>My major exploration of AI models was doing challenges on civitai.com where I learned what it takes to add creativity and prompt adherence. The challenges when I started were very difficult and for a while and I thought it was my workflow and prompts till I began building the AI models myself. </p>
-<p>My first checkpoint I just merged a few checkpoints and a lora I created with training data that consisted of places, things, and objects that when i prompted for them with other checkpoints the images were lacking the details. I had no idea about weight of the models and put my lora in at full strength, at the time I thought I was suppose to do that to make it work but the checkpoint worked and that was good enough for me at the time.</p>
-<p>What I learned at this point was I was onto something about how to make models better with my vision of creativity.</p>
-<p>more samples and data for these images can be found at the model page: <a href="https://civitai.com/models/1500905/g0dd355" target="_blank" rel="noopener noreferrer">civitai.com</a></p>
-<p>sample gallery::</p>
-<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/4NBF48DT2XBJF0GWBAMYS0DY70.png" data-size="1024x1024"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/4NBF48DT2XBJF0GWBAMYS0DY70-thumbnail.png" alt="" width="768" height="768"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/2CEKZWAV3D2WZFPE28KFB3Y3Y0.png" data-size="1024x1280"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/2CEKZWAV3D2WZFPE28KFB3Y3Y0-thumbnail.png" alt="" width="768" height="960"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/TJQHDY8RYDF1T79AZED0H1Q640.png" data-size="1024x1024"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/TJQHDY8RYDF1T79AZED0H1Q640-thumbnail.png" alt="" width="768" height="768"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/MNKN2QKHTC8P8WKMM6RR5BPZ90.jpg" data-size="1024x1024"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/MNKN2QKHTC8P8WKMM6RR5BPZ90-thumbnail.jpg" alt="" width="768" height="768"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/ZHF8YV071WZY8A06QE3XCSX940.png" data-size="1024x1024"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/ZHF8YV071WZY8A06QE3XCSX940-thumbnail.png" alt="" width="768" height="768"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/EBZMVYE4731D31WC6GCPQ4RDE0.png" data-size="1024x1024"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/EBZMVYE4731D31WC6GCPQ4RDE0-thumbnail.png" alt="" width="768" height="768"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/ZJP8EY2CANB30C2H2V9JXMYNE0.jpg" data-size="1024x1024"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/ZJP8EY2CANB30C2H2V9JXMYNE0-thumbnail.jpg" alt="" width="768" height="768"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/PQE4F3PE79H34KDG11GJA59J80.png" data-size="832x1216"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/PQE4F3PE79H34KDG11GJA59J80-thumbnail.png" alt="" width="768" height="1122"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/ES2N2WDYCPREBE6D6N7HHEA7B0.png" data-size="896x1280"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/ES2N2WDYCPREBE6D6N7HHEA7B0-thumbnail.png" alt="" width="768" height="1097"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/J794YF7FDSGNVTGVFJXXSM6SZ0.png" data-size="1024x1280"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/J794YF7FDSGNVTGVFJXXSM6SZ0-thumbnail.png" alt="" width="768" height="960"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/4ZK84YR4RQ2V13QDK94DHEVS40.png" data-size="1024x1280"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/4ZK84YR4RQ2V13QDK94DHEVS40-thumbnail.png" alt="" width="768" height="960"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/NDQ4KTVVAFYME8P30TPEZQQFW0.png" data-size="896x1280"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/NDQ4KTVVAFYME8P30TPEZQQFW0-thumbnail.png" alt="" width="768" height="1097"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/AJ6Y7F01SACBM6SG3WXEDPR920.png" data-size="896x1152"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/AJ6Y7F01SACBM6SG3WXEDPR920-thumbnail.png" alt="" width="768" height="987"></a></figure>
-<figure class="gallery__item"><a href="https://rudytrnka.com/media/posts/67/gallery/GTJ6R4WCN71VQ3GEQGJ31CFT60.png" data-size="1664x2432"><img loading="lazy" src="https://rudytrnka.com/media/posts/67/gallery/GTJ6R4WCN71VQ3GEQGJ31CFT60-thumbnail.png" alt="" width="768" height="1122"></a></figure>
-</div></div>
-<p> </p>
-<p> </p>
             ]]>
         </content>
     </entry>
